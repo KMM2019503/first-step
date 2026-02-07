@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+@theme {
+  --font-soria: 'Soria', serif;
+  --font-sans: 'Playfair Display', serif;
+}
+
+body {
+    background-color: #242424;
+}
+

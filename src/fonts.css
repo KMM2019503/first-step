@@ -1,0 +1,13 @@
+@font-face {
+  font-family: 'Soria';
+  src: url('./assets/fonts/Soria.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('./assets/fonts/PlayfairDisplay.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
