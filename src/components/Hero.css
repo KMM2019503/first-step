@@ -10,15 +10,16 @@
 .split-text > span:nth-child(1) {
   position: absolute;
   top: 0; left: 0;
-  color: #F25912;
-  transition: 0.3s ease-in-out;
-  transition-delay: 0.3s;
+  color: #EAEFEF;
+  transition: 0.5s ease-in-out;
+  transition-delay: 0.35s;
   letter-spacing: 10px;
   clip-path: polygon(0 0, 100% 0%, 0% 100%);
   overflow: hidden;
   white-space: nowrap;
   width: 100%;
   animation: hint-top 3s ease-in-out infinite;
+  animation-delay: 0.85s;
 }
 
 .split-text:hover > span:nth-child(1) {
@@ -30,15 +31,16 @@
 .split-text > span:nth-child(2) {
   position: absolute;
   top: 0; left: 0;
-  color: #5C3E94;
+  color: #EAEFEF;
   letter-spacing: 10px;
-  transition: 0.3s ease-in-out;
-  transition-delay: 0.3s;
+  transition: 0.5s ease-in-out;
+  transition-delay: 0.35s;
   clip-path: polygon(100% 0%,100% 100%,0 100% );
   overflow: hidden;
   white-space: nowrap;
   width: 100%;
   animation: hint-bottom 3s ease-in-out infinite;
+  animation-delay: 0.85s;
 }
 
 .split-text:hover > span:nth-child(2) {
@@ -52,7 +54,7 @@
   top: 40%; left: 0;
   transform: translateY(-50%) scaleY(0);
   width: 100%;
-  color: oklch(67.3% 0.182 276.935);
+  color: #ffffff;
   background: transparent;
   font-size: 0.2em;
   font-weight: 800;
